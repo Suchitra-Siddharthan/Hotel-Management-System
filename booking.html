@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Room</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Book a Room</h1>
+    <form id="bookingForm">
+        <label>Email: <input type="email" id="bookingEmail" required></label>
+        <label>Room Type: 
+            <select id="roomType">
+                <option value="single">Single</option>
+                <option value="double">Double</option>
+                <option value="suite">Suite</option>
+            </select>
+        </label>
+        <button type="submit">Book</button>
+    </form>
+    <button onclick="goHome()">Back to Home</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
